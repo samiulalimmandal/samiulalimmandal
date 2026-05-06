@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Samiul Alim Mandal 👋
 
-<!--
-**samiulalimmandal/samiulalimmandal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## MSc Geospatial Science Student
 
-Here are some ideas to get you started:
+Focused on:
+- GIS
+- Remote Sensing
+- Spatial Analysis
+- Geospatial Python
+- Satellite Image Processing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tools & Technologies
+- QGIS
+- ArcGIS
+- Python
+- Google Earth Engine
+- GeoPandas
+- GDAL
+- PostGIS
+
+---
+
+## Current Learning
+- Machine Learning for Remote Sensing
+- Spatial Data Science
+- Web GIS
+- LiDAR Analysis
+
+---
+
+## Project Interests
+- Land Use Land Cover Mapping
+- NDVI Analysis
+- Flood Risk Mapping
+- Urban Growth Analysis
+- Environmental GIS
+
+---
+
+## Goals
+Building practical geospatial projects and improving analytical skills through GIS and remote sensing workflows.
+
+---
+
+## Connect With Me
+- LinkedIn: Coming Soon
+- Portfolio: Coming Soon
